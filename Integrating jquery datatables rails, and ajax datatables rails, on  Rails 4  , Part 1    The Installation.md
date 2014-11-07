@@ -83,3 +83,86 @@ Rails.application.routes.draw do
 ```
 rails s
 ```
+
+Now when you visit the app in your browser, at http://localhost:3000, you should see this:
+
+![image from google](https://lh3.googleusercontent.com/lNoy0_NoykX3p6vO_Rho7jg6PzBzPX3tX3Nqm_UiyOaXZkeuiSTcCZPdi4SYLJZA3KDq=w1295-h537)
+
+
+***
+
+### Integrating Bootstrap with Rails
+
+Now that we have a Rails app with some data in it, we can start working on integrating jquery-datatables-rails, and ajax-datatables-rails.
+
+> ### Install these two Ruby Gems jquery-datatables-rails, and ajax-datatables-rails 
+
+Let’s add the necessary gems to our Gemfile:
+
+```
+# Gemfile
+
+...
+
+gem 'jquery-datatables-rails', git: 'git://github.com/rweng/jquery-datatables-rails.git', branch: 'master'
+gem 'ajax-datatables-rails'
+```
+> Now run
+
+```
+bundle install
+```
+to install the gems.
+
+> ### Import Datatable Javascript assets
+
+You need to add:
+```
+//= require dataTables/jquery.dataTables
+```
+to your` app/assets/javascripts/application.js` file.
+
+> ###  Import Bootstrap CSS assets
+
+```
+*= require dataTables/jquery.dataTables
+```
+
+to your` app/assets/stylesheets/application.css` file.
+
+> It is important that it comes after:
+
+```
+//= require jquery
+```
+
+> Your application.js file should look like this:
+
+```
+// app/assets/javascripts/application.js
+
+//= require jquery
+//= require jquery_ujs
+//= require turbolinks
+//= require dataTables/jquery.dataTables
+//= require_tree .
+```
+
+> It is also important that:
+
+```
+//= require_tree .
+```
+
+is the last thing to be required.
+
+
+The reason is, `//= require_tree` . compiles each of the other Javascript files in the javascripts directory and any subdirectories. If you require `dataTables/jquery.dataTables` after everything else, your other scripts may not have access to the `DataTables` functions.
+
+
+***
+
+**Congratulations**
+You now have a working Rails app with Datatable installed. In Next post in this series will tech you how to enable datatables with ajax functionality for your html table. 
+
+Part 2 The Datatables with ajax functionality
