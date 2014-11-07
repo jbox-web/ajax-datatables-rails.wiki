@@ -180,4 +180,4 @@ $ ->
 ![image from google](https://lh4.googleusercontent.com/Tqs-jeg7LGdbE6Nj1E_R2adOp28Z2EsZIpv5MHXYhFgb3-2QQL2Z1f8yM4EGBRQ14Rqw=w1295-h537)
 
 
-You have success full integrated and enabled datatables on your project . Thank you for reading .
+You have successfully integrated and enabled datatables on your project . Thank you for reading .
