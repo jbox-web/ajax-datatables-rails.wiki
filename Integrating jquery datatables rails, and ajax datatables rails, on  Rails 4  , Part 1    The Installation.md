@@ -90,7 +90,7 @@ rails s
 
 Now when you visit the app in your browser, at http://localhost:3000, you should see this:
 
-![image from google](https://lh3.googleusercontent.com/lNoy0_NoykX3p6vO_Rho7jg6PzBzPX3tX3Nqm_UiyOaXZkeuiSTcCZPdi4SYLJZA3KDq=w1295-h537)
+![image from google](https://lh6.googleusercontent.com/RtF-cFLdeOqYzWTNuejqAjIIZRS9WFaxp0ll6YQJluTvVHNiogQ--XVLpHY6_wt7LpIs=w1295-h537)
 
 
 ***
