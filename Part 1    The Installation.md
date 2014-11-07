@@ -28,7 +28,7 @@ And We will also teach you how to create a Rails app and integrate it with jquer
 
 **Create a new Rails application**
 
-This section will help you create a new Rails application. If you already have an application that you want to integrate with jquery-datatables-rails and ajax-datatables-rails, please skip to the next section.
+This section will help you create a new Rails application. If you already have an application that you want to integrate with jquery-datatables-rails and ajax-datatables-rails, please skip to [Part 2 The Datatables with ajax functionality](https://github.com/antillas21/ajax-datatables-rails/wiki/Part-2-The-Datatables-with-ajax-functionality).
 
 > First you will need to make sure that you install the Rails gem.
 
