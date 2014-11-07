@@ -169,4 +169,4 @@ The reason is, `//= require_tree` . compiles each of the other Javascript files 
 **Congratulations**
 You now have a working Rails app with Datatable installed. In Next post in this series will tech you how to enable datatables with ajax functionality for your html table. 
 
-Part 2 The Datatables with ajax functionality
+Read Part 2 of this turorial series for to enable datatables with ajax functionality
