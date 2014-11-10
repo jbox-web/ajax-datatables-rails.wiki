@@ -177,7 +177,7 @@ $ ->
 ```
 **Congratulations** Now when you visit the app in your browser, at http://localhost:3000, you should see this:
 
-![image from google](https://lh4.googleusercontent.com/Tqs-jeg7LGdbE6Nj1E_R2adOp28Z2EsZIpv5MHXYhFgb3-2QQL2Z1f8yM4EGBRQ14Rqw=w1295-h537)
+![image from google](https://lh4.googleusercontent.com/ZwXmjb7W1_YmLLlovgzXhn9hnZaiX1Zp8PYv8QQ1TM_VaNpN6l0hxK9LrMjrX7xWd4WRVw=w1295-h537)
 
 
 You have successfully integrated and enabled datatables on your project . Thank you for reading .
