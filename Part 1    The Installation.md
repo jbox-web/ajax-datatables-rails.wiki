@@ -95,9 +95,9 @@ Now when you visit the app in your browser, at http://localhost:3000, you should
 
 ***
 
-### Integrating Bootstrap with Rails
+### Integrating ajax-datatables-rails with Rails
 
-Now that we have a Rails app with some data in it, we can start working on integrating jquery-datatables-rails, and ajax-datatables-rails.
+Now that we have a Rails app with some data in it, we can start working on integrating ajax-datatables-rails.
 
 > ### Install these three Ruby Gems jquery-datatables-rails, ajax-datatables-rails , and kaminari
 
@@ -126,7 +126,7 @@ You need to add:
 ```
 to your` app/assets/javascripts/application.js` file.
 
-> ###  Import Bootstrap CSS assets
+> ###  Import datatable CSS assets
 
 ```
 *= require dataTables/jquery.dataTables
