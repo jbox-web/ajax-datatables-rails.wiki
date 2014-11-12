@@ -126,7 +126,7 @@ You need to add:
 ```
 to your` app/assets/javascripts/application.js` file.
 
-> ###  Import datatable CSS assets
+> ###  Import Datatable CSS assets
 
 ```
 *= require dataTables/jquery.dataTables
