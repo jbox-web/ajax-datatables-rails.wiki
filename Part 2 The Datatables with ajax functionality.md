@@ -19,7 +19,7 @@ To enable datatables we have to two things
 
 ### Generate custom datatable configuration file
 
-```
+```bash
 rails generate datatable User
 ```
 
@@ -29,7 +29,7 @@ This will generate a file named `user_datatable.rb` in `app/datatables`.
 
 **Before making any change the file will look like this**
 
-```
+```ruby
 # uncomment the appropriate paginator module,
 # depending on gems available in your project.
 # include AjaxDatatablesRails::Extensions::Kaminari
@@ -57,14 +57,14 @@ end
 
 * For listing record from database to table you have to select what are all the attributes you are going to list on the html table on the `data` funciton.
 
-```
+```ruby
 def data
 end 
 ```
 
 * For selecting query you have to define in this function
 
-```
+```ruby
 get_raw_records
 ```
 
@@ -92,7 +92,7 @@ get_raw_records
 
 **After making changes my UserDatatable.rb file will look like this**
 
-```
+```ruby
 class UserDatatable < AjaxDatatablesRails::Base
   # uncomment the appropriate paginator module,
   # depending on gems available in your project.
@@ -139,7 +139,7 @@ end
 
 **Initialize on view file (app/views/users/index.html.erb)**
 
-```
+```html
 <table id="users-table", data-source="<%= users_path(format: :json) %>">
   <thead>
     <tr>
@@ -156,7 +156,7 @@ end
 
 **Initialize on controller index action on this file (app/controllers/users_controller.rb)**
 
-```
+```ruby
   def index
     respond_to do |format|
       format.html
@@ -167,7 +167,7 @@ end
 
 **Initialize js on this file (app/assets/javascripts/users.js.coffee)**
 
-```
+```javascript
 $ ->
   $('#users-table').dataTable
     processing: true
