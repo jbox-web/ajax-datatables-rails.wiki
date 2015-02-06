@@ -51,7 +51,7 @@ end
 
 * For `paginator options`, just uncomment the paginator you would like to use, given the gems bundled in your project. For example, if your models are using `Kaminari`, uncomment `AjaxDatatablesRails::Extensions::Kaminari`. 
 
-* For sortable_columns, assign an array of the database columns that correspond to the columns in our view table. For `example [users.name, users.phone]`. This array is used for sorting by various columns.
+* For sortable_columns, assign an array of the database columns that correspond to the columns in our view table. For `example [users.name, users.phone]`. This array is used for sorting by various columns. In 0.3.0, this array [*cannot* be blank](https://github.com/antillas21/ajax-datatables-rails/issues/78).
 
 * For searchable_columns, assign an array of the database columns that you want searchable by datatables. For `example [users.name, users.phone]`
 
@@ -130,6 +130,8 @@ class UserDatatable < AjaxDatatablesRails::Base
 
 end
 ```
+
+In 0.3.0, the ordering of these columns in `data` and `sortable_columns` is important and must be aligned.
 
 ### Initialize datatables on the following files
 
