@@ -55,7 +55,7 @@ end
 
 * For searchable_columns, assign an array of the database columns that you want searchable by datatables. For `example [users.name, users.phone]`
 
-* For listing record from database to table you have to select what are all the attributes you are going to list on the html table on the `data` funciton.
+* For listing record from database to table you have to select what are all the attributes you are going to list on the html table on the `data` function.
 
 ```ruby
 def data
