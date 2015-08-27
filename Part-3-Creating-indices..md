@@ -6,7 +6,7 @@ In order to speed up the `ILIKE` queries that are executed when using the defaul
 def change
   enable_extension :pg_trgm
   TEXT_SEARCH_ATTRIBUTES = ['your', 'attributes']
-  table = 'your_table'
+  TABLE = 'your_table'
 
   TEXT_SEARCH_ATTRIBUTES.each do |attr|
     reversible do |dir|
@@ -15,7 +15,7 @@ def change
       end
       
       dir.down do
-        remove_index table.to_sym, name: "#{table}_#{attr}_gin"
+        remove_index TABLE.to_sym, name: "#{TABLE}_#{attr}_gin"
       end
     end
   end
