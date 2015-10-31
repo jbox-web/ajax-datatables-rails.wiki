@@ -174,7 +174,7 @@ $ ->
   $('#users-table').dataTable
     processing: true
     serverSide: true
-    ajaxSource: $('#users-table').data('source')
+    ajax: $('#users-table').data('source')
     pagingType: 'full_numbers'
 ```
 **Congratulations** Now when you visit the app in your browser, at http://localhost:3000, you should see this:
