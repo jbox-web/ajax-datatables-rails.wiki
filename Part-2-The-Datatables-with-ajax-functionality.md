@@ -10,7 +10,7 @@ To enable datatables we have to two things
 
 1. Initialize datatables on the following files 
 
-(for this example we are going to work on user related files witch we already created on previous part of this tutorial)
+(for this example we are going to work on user related files which we already created on previous part of this tutorial)
 
   *  app/views/users/index.html.erb
   *  app/controllers/users_controller.rb
