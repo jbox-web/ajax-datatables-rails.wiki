@@ -2,13 +2,13 @@ This is part 2 of a 2-part tutorial series.
 
 In this part two of this tutorial we will going to teach you have to enable Datatables with ajax functionality to our html table.
 
-To enable datatables we have to two things
+To enable datatables we have to do three things
 
 1. Generate custom datatable configuration file
 
-1. Configure custom datatable configuration file for your model
+2. Configure custom datatable configuration file for your model
 
-1. Initialize datatables on the following files 
+3. Initialize datatables on the following files 
 
 (for this example we are going to work on user related files which we already created on previous part of this tutorial)
 
