@@ -30,12 +30,6 @@ This will generate a file named `user_datatable.rb` in `app/datatables`.
 **Before making any change the file will look like this**
 
 ```ruby
-# uncomment the appropriate paginator module,
-# depending on gems available in your project.
-# include AjaxDatatablesRails::Extensions::Kaminari
-# include AjaxDatatablesRails::Extensions::WillPaginate
-# include AjaxDatatablesRails::Extensions::SimplePaginator
-
 def sortable_columns
   # list columns inside the Array in string dot notation.
   # Example: 'users.name'
@@ -48,12 +42,6 @@ def searchable_columns
   @searchable_columns ||= []
 end
 ```
-
-* For `paginator options`, just uncomment the paginator you would like to use, given the gems bundled in your project. For example, if your models are using `Kaminari`, uncomment `AjaxDatatablesRails::Extensions::Kaminari`. 
-
-* For sortable_columns, assign an array of the database columns that correspond to the columns in our view table. For `example [users.name, users.phone]`. This array is used for sorting by various columns. In 0.3.0, this array [*cannot* be blank](https://github.com/antillas21/ajax-datatables-rails/issues/78).
-
-* For searchable_columns, assign an array of the database columns that you want searchable by datatables. For `example [users.name, users.phone]`
 
 * For listing record from database to table you have to select what are all the attributes you are going to list on the html table on the `data` function.
 
