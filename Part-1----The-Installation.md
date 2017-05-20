@@ -95,33 +95,27 @@ Now when you visit the app in your browser, at http://localhost:3000, you should
 
 Now that we have a Rails app with some data in it, we can start working on integrating ajax-datatables-rails.
 
-> ### Install these three Ruby Gems jquery-datatables-rails, ajax-datatables-rails , and kaminari
+* Let’s add the necessary gems to our Gemfile:
 
-Let’s add the necessary gems to our Gemfile:
-
-```
+```ruby
 # Gemfile
 ...
 
 gem 'jquery-datatables-rails', git: 'git://github.com/rweng/jquery-datatables-rails.git', branch: 'master'
 gem 'ajax-datatables-rails'
 ```
-> Now run
 
-```
+Now run
+
+```sh
 bundle install
 ```
-> to install the gems.
 
-> Import Datatable Javascript assets
+to install the gems.
+
+* Import Datatable CSS assets
 
 You need to add:
-```
-//= require dataTables/jquery.dataTables
-```
-to your` app/assets/javascripts/application.js` file.
-
-> Import Datatable CSS assets
 
 ```
 *= require dataTables/jquery.dataTables
@@ -129,17 +123,24 @@ to your` app/assets/javascripts/application.js` file.
 
 to your` app/assets/stylesheets/application.css` file.
 
-> It is important that it comes after:
+* Import Datatable Javascript assets
+
+You need to add:
+
+```
+//= require dataTables/jquery.dataTables
+```
+to your` app/assets/javascripts/application.js` file.
+
+It is important that it comes after:
 
 ```
 //= require jquery
 ```
 
-> Your application.js file should look like this:
+Your `application.js` file should look like this:
 
 ```
-// app/assets/javascripts/application.js
-
 //= require jquery
 //= require jquery_ujs
 //= require turbolinks
@@ -147,7 +148,7 @@ to your` app/assets/stylesheets/application.css` file.
 //= require_tree .
 ```
 
-> It is also important that:
+It is also important that:
 
 ```
 //= require_tree .
@@ -155,13 +156,12 @@ to your` app/assets/stylesheets/application.css` file.
 
 is the last thing to be required.
 
-
 The reason is, `//= require_tree` . compiles each of the other Javascript files in the javascripts directory and any subdirectories. If you require `dataTables/jquery.dataTables` after everything else, your other scripts may not have access to the `DataTables` functions.
-
 
 ***
 
-**Congratulations**
+## Congratulations
+
 You now have a working Rails app with Datatable installed. In Next post in this series will tech you how to enable datatables with ajax functionality for your html table. 
 
-Read [part 2](https://github.com/antillas21/ajax-datatables-rails/wiki/Part-2-The-Datatables-with-ajax-functionality) of this turorial series for to enable datatables with ajax functionality
+Read [part 2](https://github.com/jbox-web/ajax-datatables-rails/wiki/Part-2-The-Datatables-with-ajax-functionality) of this turorial series for to enable datatables with ajax functionality.
