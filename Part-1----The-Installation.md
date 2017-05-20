@@ -5,7 +5,6 @@ In part one of this tutorial, we will introduce you to these four tools
 1. DataTable (Jquery Library)
 1. jquery-datatables-rails (Ruby Gem)
 1. ajax-datatables-rails (Ruby Gem)
-1. kaminari (Ruby Gem)
 
 And We will also teach you how to create a Rails app and integrate it with jquery-datatables-rails and ajax-datatables-rails.
 
@@ -21,10 +20,6 @@ And We will also teach you how to create a Rails app and integrate it with jquer
 **What is ajax-datatables-rails?**
 
 [ajax-datatables-rails](https://github.com/antillas21/ajax-datatables-rails) is a ruby gem,it helps to enable ajax functionality for datatable, and this gem  makes our life lot easier , without this gem the way to enable ajax on your datatable is very cumbersome , for that i am thanking ajax-datatables-rails.
-
-**What is kaminari?**
-
-[kaminari](https://github.com/amatsuda/kaminari) is a Scope & Engine based, clean, powerful, customizable and sophisticated paginator for modern web app frameworks and ORMs
 
 **Create a new Rails application**
 
