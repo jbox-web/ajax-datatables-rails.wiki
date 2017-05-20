@@ -8,6 +8,7 @@ In part one of this tutorial, we will introduce you to these four tools
 
 And We will also teach you how to create a Rails app and integrate it with jquery-datatables-rails and ajax-datatables-rails.
 
+## Introduction
 
 **What is DataTable?**
 
@@ -21,7 +22,7 @@ And We will also teach you how to create a Rails app and integrate it with jquer
 
 [ajax-datatables-rails](https://github.com/antillas21/ajax-datatables-rails) is a ruby gem,it helps to enable ajax functionality for datatable, and this gem  makes our life lot easier , without this gem the way to enable ajax on your datatable is very cumbersome , for that i am thanking ajax-datatables-rails.
 
-**Create a new Rails application**
+## Create a new Rails application
 
 This section will help you create a new Rails application. If you already have an application that you want to integrate with jquery-datatables-rails and ajax-datatables-rails, please skip to [Part 2 The Datatables with ajax functionality](https://github.com/antillas21/ajax-datatables-rails/wiki/Part-2-The-Datatables-with-ajax-functionality).
 
@@ -90,7 +91,7 @@ Now when you visit the app in your browser, at http://localhost:3000, you should
 
 ***
 
-### Integrating ajax-datatables-rails with Rails
+## Integrating ajax-datatables-rails with Rails
 
 Now that we have a Rails app with some data in it, we can start working on integrating ajax-datatables-rails.
 
@@ -104,16 +105,15 @@ Let’s add the necessary gems to our Gemfile:
 
 gem 'jquery-datatables-rails', git: 'git://github.com/rweng/jquery-datatables-rails.git', branch: 'master'
 gem 'ajax-datatables-rails'
-gem "kaminari"
 ```
 > Now run
 
 ```
 bundle install
 ```
-to install the gems.
+> to install the gems.
 
-> ### Import Datatable Javascript assets
+> Import Datatable Javascript assets
 
 You need to add:
 ```
@@ -121,7 +121,7 @@ You need to add:
 ```
 to your` app/assets/javascripts/application.js` file.
 
-> ###  Import Datatable CSS assets
+> Import Datatable CSS assets
 
 ```
 *= require dataTables/jquery.dataTables
