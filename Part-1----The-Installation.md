@@ -16,7 +16,7 @@ And We will also teach you how to create a Rails app and integrate it with jquer
 
 **What is jquery-datatables-rails?**
 
-[jquery-datatables-rails](https://github.com/rweng/jquery-datatables-rails) is a ruby gem and this packages the jQuery DataTables plugin for easy use with the Rails 3.1+ asset pipleine. It provides all the basic DataTables files, and a few of the extras.
+[jquery-datatables-rails](https://github.com/rweng/jquery-datatables-rails) is a ruby gem and this packages the jQuery DataTables plugin for easy use with the Rails 3.1+ asset pipeline. It provides all the basic DataTables files, and a few of the extras.
 
 **What is ajax-datatables-rails?**
 
