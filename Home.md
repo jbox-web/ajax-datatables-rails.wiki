@@ -1,3 +1,5 @@
+### This wiki file is not up to date and it will be working for version 0.3.0 and not for newer version i.e. 0.4.0
+
 Welcome to the ajax-datatables-rails wiki!
 
 Tutorial for Integrating `ajax-datatables-rails`, on  Rails 4 .
