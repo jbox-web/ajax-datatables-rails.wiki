@@ -1,3 +1,6 @@
+## This wiki file is not up to date and it will be working for version 0.3.0 and not for newer version i.e. 0.4.0 
+
+
 This is part 2 of a 2-part tutorial series.
 
 In this part two of this tutorial we will going to teach you have to enable Datatables with ajax functionality to our html table.
